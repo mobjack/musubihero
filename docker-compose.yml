@@ -1,0 +1,13 @@
+services:
+  musubi:
+    build: .
+    container_name: musubihero
+    restart: unless-stopped
+    environment:
+      MUSUBI_ROOT: /app
+    volumes:
+      - ./config:/app/config
+      - ./tokens:/app/tokens
+      - ./data:/app/data
+      - ./logs:/app/logs
+    # No ports — outbound HTTPS only to Google / Microsoft
