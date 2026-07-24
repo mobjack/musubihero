@@ -142,9 +142,15 @@ cython_debug/
 .DS_Store
 
 # Musubi
-data/*.pkl
-data/*.json
+data/*
+!data/.gitkeep
+tokens/*
+!tokens/.gitkeep
 logs/*.jsonl
 config/creds.json
+config/gmail_client_secrets.json
 config/creds-*.json
+!config/creds-example.json
+*.egg-info/
+src/*.egg-info/
 v1/
